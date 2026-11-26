@@ -35,7 +35,7 @@ The DMS role requires the following plugin JARs. Download them and place them in
 * **Store Controller**
   https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/releases/download/v1.0.0.3/mii-store-controller-1.0.0.3.jar
 * **Transit**
-  https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu/releases/download/v1.0.0.2/mii-transit-dmst-1.0.0.2.jar
+  https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu/releases/download/v1.0.0.5/mii-transit-dmst-1.0.0.5.jar
 
 ## FHIR bundle
 
